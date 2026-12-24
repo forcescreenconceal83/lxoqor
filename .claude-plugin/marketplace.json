@@ -1,0 +1,14 @@
+{
+  "name": "stock-trader-skills",
+  "owner": {
+    "name": "coraltechh"
+  },
+  "description": "Claude skills for stock traders, built on free, SEC-checked data.",
+  "plugins": [
+    {
+      "name": "stock-trader-skills",
+      "source": "./",
+      "description": "Investment committee reports, screener, market regime, 13F, insider and Congress trades, fundamentals, technicals with backtests, scenarios and a portfolio journal for US stocks, using free data checked against SEC filings. Does not place trades. Not investment advice."
+    }
+  ]
+}
